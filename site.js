@@ -19,3 +19,8 @@ document.addEventListener('keydown', function(e){
 });
 
 // Square manages availability for the limited wreath sale.
+
+// Keep the footer copyright year current
+document.querySelectorAll('footer .year').forEach(function(el){
+  el.textContent = new Date().getFullYear();
+});
